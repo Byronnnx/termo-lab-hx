@@ -1,0 +1,6 @@
+{
+  "name": "TermoLab HX — Laboratorio de Intercambiadores de Calor",
+  "description": "Simulador interactivo de ingeniería química para intercambiadores de calor de doble tubo y de coraza y tubos con rigor académico (Çengel, Kern, Incropera).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
